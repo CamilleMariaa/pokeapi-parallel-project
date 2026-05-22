@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Imagens e benchmarks
+images/
+benchmarks/*.png
+
+# CSVs temporários
+benchmarks/*.csv
+
+# Ambiente virtual
+venv/
+.env
